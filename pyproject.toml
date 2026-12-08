@@ -25,7 +25,7 @@ where = ["src"]
 go2_flatwalk_remote = ["assets/go2/*.xml", "assets/go2/assets/*.obj"]
 
 [tool.uv.sources]
-motrixlab = { git = "https://github.com/Motphys/MotrixLab", rev = "5aa2ed36fbcabc29559e9cce29e3847e7609ca47", subdirectory = "motrixlab" }
-motrix-rl = { git = "https://github.com/Motphys/MotrixLab", rev = "5aa2ed36fbcabc29559e9cce29e3847e7609ca47", subdirectory = "motrix_rl" }
-motrix-rl-rslrl = { git = "https://github.com/Motphys/MotrixLab", rev = "5aa2ed36fbcabc29559e9cce29e3847e7609ca47", subdirectory = "motrix_rl_rslrl" }
-motrix-envs = { git = "https://github.com/Motphys/MotrixLab", rev = "5aa2ed36fbcabc29559e9cce29e3847e7609ca47", subdirectory = "motrix_envs" }
+motrixlab = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrixlab" }
+motrix-rl = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrix_rl" }
+motrix-rl-rslrl = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrix_rl_rslrl" }
+motrix-envs = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrix_envs" }
