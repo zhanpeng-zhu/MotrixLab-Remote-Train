@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77,<83"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "go2-flatwalk-remote"
+version = "0.1.0"
+description = "Minimal MotrixLab plugin-injection project for Go2 flat-walk training"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "motrixlab",
+    "motrix-rl[cuda]",
+    "motrix-rl-rslrl",
+    "motrix-envs",
+    "tensorboard>=2.18",
+]
+
+[project.entry-points."motrix_env_core.envs"]
+go2-flatwalk-remote = "go2_flatwalk_remote:register"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+go2_flatwalk_remote = ["assets/go2/*.xml", "assets/go2/assets/*.obj"]
+
+[tool.uv.sources]
+motrixlab = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrixlab" }
+motrix-rl = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrix_rl" }
+motrix-rl-rslrl = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrix_rl_rslrl" }
+motrix-envs = { git = "https://github.com/Motphys/MotrixLab", rev = "88b70e775e5c0bd4d030a4ef1c445b77f5d9a672", subdirectory = "motrix_envs" }
